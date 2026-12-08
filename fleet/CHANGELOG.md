@@ -1,3 +1,7 @@
+## 5.0.0
+
+- Update Fleet server to [v5.0.0](https://github.com/fleetdm/fleet/releases/tag/fleet-v5.0.0)
+
 ## 4.93.0
 
 - Update Fleet server to [v4.93.0](https://github.com/fleetdm/fleet/releases/tag/fleet-v4.93.0)
